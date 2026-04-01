@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Laboratorio JS</title>
+</head>
+<body>
+    <h1>Laboratorio JavaScript</h1>
+    <p id="resultado"></p>
+
+    <script>
+        // Solicitar datos al usuario
+        let nombre = prompt("Ingresa tu nombre:");
+        let edad = parseInt(prompt("Ingresa tu edad:"));
+
+        // Lógica
+        let mensaje = "";
+
+        if (edad >= 18) {
+            mensaje = "Hola " + nombre + ", eres mayor de edad.";
+        } else {
+            mensaje = "Hola " + nombre + ", eres menor de edad.";
+        }
+
+        // Mostrar resultado en pantalla
+        document.getElementById("resultado").innerText = mensaje;
+
+        console.log("Usuario:", nombre);
+        console.log("Edad:", edad);
+    </script>
+</body>
+</html>
