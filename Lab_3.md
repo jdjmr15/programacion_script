@@ -9,7 +9,7 @@ El objetivo es integrar múltiples acciones en un solo flujo utilizando la termi
 ---
 
 ## 🧩 Tareas
-
+Crear este procedimiento en una carpeta `Lab_3` dentro de la carpeta `Lab_260415`.
 - Crear una carpeta llamada `flujo`
 - Crear archivos de trabajo
 - Editar el contenido de uno de los archivos
