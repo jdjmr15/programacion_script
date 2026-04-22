@@ -1,0 +1,20 @@
+2026/04/22 10:01:12 [error] 1024#1024: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 192.168.1.10, server: app.local, request: "GET /api/login HTTP/1.1", upstream: "http://127.0.0.1:5000/login"
+2026/04/22 10:01:15 [warn] 1024#1024: *2 upstream server temporarily disabled while connecting to upstream, client: 192.168.1.11
+2026/04/22 10:01:20 [error] 1024#1024: *3 open() "/var/www/html/favicon.ico" failed (2: No such file or directory), client: 192.168.1.12
+2026/04/22 10:01:25 [info] 1024#1024: *4 client closed connection prematurely, client: 192.168.1.13
+2026/04/22 10:01:30 [error] 1024#1024: *5 upstream timed out (110: Connection timed out), client: 192.168.1.14
+2026/04/22 10:01:35 [error] 1024#1024: *6 recv() failed (104: Connection reset by peer), client: 192.168.1.15
+2026/04/22 10:01:40 [warn] 1024#1024: *7 upstream response is buffered, client: 192.168.1.16
+2026/04/22 10:01:45 [error] 1024#1024: *8 permission denied while accessing "/var/www/secure", client: 192.168.1.17
+2026/04/22 10:01:50 [error] 1024#1024: *9 connect() to upstream failed, client: 192.168.1.18
+2026/04/22 10:01:55 [info] 1024#1024: *10 request completed successfully, client: 192.168.1.19
+2026/04/22 10:02:00 [error] 1024#1024: *11 upstream sent invalid response, client: 192.168.1.20
+2026/04/22 10:02:05 [warn] 1024#1024: *12 slow client detected, client: 192.168.1.21
+2026/04/22 10:02:10 [error] 1024#1024: *13 file not found "/var/www/html/index.html", client: 192.168.1.22
+2026/04/22 10:02:15 [error] 1024#1024: *14 SSL handshake failed, client: 192.168.1.23
+2026/04/22 10:02:20 [info] 1024#1024: *15 normal request, client: 192.168.1.24
+2026/04/22 10:02:25 [error] 1024#1024: *16 upstream connection reset, client: 192.168.1.25
+2026/04/22 10:02:30 [warn] 1024#1024: *17 high memory usage detected
+2026/04/22 10:02:35 [error] 1024#1024: *18 broken pipe while writing response, client: 192.168.1.26
+2026/04/22 10:02:40 [error] 1024#1024: *19 upstream server unavailable, client: 192.168.1.27
+2026/04/22 10:02:45 [info] 1024#1024: *20 request finished, client: 192.168.1.28

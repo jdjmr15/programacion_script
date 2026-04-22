@@ -1,0 +1,20 @@
+Apr 22 10:05:01 servidor sshd[1234]: Failed password for invalid user admin from 192.168.1.50 port 22 ssh2
+Apr 22 10:05:05 servidor sshd[1235]: Failed password for root from 192.168.1.50 port 22 ssh2
+Apr 22 10:05:10 servidor sshd[1236]: Failed password for user1 from 192.168.1.51 port 22 ssh2
+Apr 22 10:05:15 servidor sshd[1237]: Accepted password for usuario from 192.168.1.52 port 22 ssh2
+Apr 22 10:05:20 servidor sshd[1238]: Failed password for invalid user test from 192.168.1.50 port 22 ssh2
+Apr 22 10:05:25 servidor sshd[1239]: Failed password for root from 192.168.1.50 port 22 ssh2
+Apr 22 10:05:30 servidor sshd[1240]: Failed password for user2 from 192.168.1.53 port 22 ssh2
+Apr 22 10:05:35 servidor sshd[1241]: Failed password for invalid user guest from 192.168.1.50 port 22 ssh2
+Apr 22 10:05:40 servidor sshd[1242]: Accepted password for admin from 192.168.1.54 port 22 ssh2
+Apr 22 10:05:45 servidor sshd[1243]: Failed password for root from 192.168.1.50 port 22 ssh2
+Apr 22 10:05:50 servidor sshd[1244]: Failed password for user3 from 192.168.1.55 port 22 ssh2
+Apr 22 10:05:55 servidor sshd[1245]: Failed password for invalid user hacker from 192.168.1.50 port 22 ssh2
+Apr 22 10:06:00 servidor sshd[1246]: Failed password for root from 192.168.1.50 port 22 ssh2
+Apr 22 10:06:05 servidor sshd[1247]: Accepted password for dev from 192.168.1.56 port 22 ssh2
+Apr 22 10:06:10 servidor sshd[1248]: Failed password for user4 from 192.168.1.57 port 22 ssh2
+Apr 22 10:06:15 servidor sshd[1249]: Failed password for invalid user admin from 192.168.1.50 port 22 ssh2
+Apr 22 10:06:20 servidor sshd[1250]: Failed password for root from 192.168.1.50 port 22 ssh2
+Apr 22 10:06:25 servidor sshd[1251]: Failed password for user5 from 192.168.1.58 port 22 ssh2
+Apr 22 10:06:30 servidor sshd[1252]: Failed password for invalid user oracle from 192.168.1.50 port 22 ssh2
+Apr 22 10:06:35 servidor sshd[1253]: Failed password for root from 192.168.1.50 port 22 ssh2
